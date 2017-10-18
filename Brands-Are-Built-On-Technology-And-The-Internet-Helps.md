@@ -1,6 +1,6 @@
 Enterprises are built on a very strong foundation of trust and dexterity. This condition is always prevalent when identifying a brand from a pool of others. Those companies that favour technology have always made it to the top of the league. This is quite astounding to understand but once someone gets a hold of things, it is very easy to comprehend how the system works as of today. Brands are simply a brainchild of effective design and effective marketing put together in a single plate to be savoured by technology driven crowd. What [Scottsdale Web Design](https://www.scottsdalewebdesign.com/) does is to ensure that the technology that is provided to attract the crowd of today is relevant till tomorrow as well. The futuristic mind set allows a lot of room for constant improvement. 
 
-# **How Brands Can Make An Impact **
+# How Brands Can Make An Impact 
 
 Brands make an impact through concurrent streaming of their manifestation. They will simply barge in through various mediums and ensure the consumer is never forgotten about it. Continuous play back of its advertisement is one way, but a catchy technology that will make its web page attractive will like a magnet, pull crowd closer. This is highly impactful and will never go off style. Sometimes brand go through a scale of death and devastation thanks to the very foundation of non-technology related red tape mentality that it belongs to. This idea of restriction will never work and can totally go overboard when practised without a purpose. 
 
@@ -8,6 +8,6 @@ Brands make an impact through concurrent streaming of their manifestation. They 
 
 Any brand that believes in the theory of good luck is actually wasting itself in the drain. There is nothing called good luck when it comes to brand building. Everything is based on pure determination and the will to survive in today’s competitive market. Whatever has been the case, there is absolutely no reason to believe that a brand cannot succeed if there is enough and more redundant technology out there that cannot be used. The same applies for technologies that do not have a background of zero collapse and troubleshooting methodologies which will enable it to get back to one frame, in spite of any complications that are bound to happen. Unless there is light at the end of the tunnel, a brand that travels towards the cave’s mouth is simply trying to evade the distance and not reach a destination. Such is the rule of an honourable brand, that if it plans on succeeding it has to have a clear goal and a definitive technology bound instrument to reach the final destination. The application of strategies work very well only when there is fair amount of time, knowledge and investment put into the resource making it clearly the best among many others. 
 
-## **What Does The Future Hold For Any Technology Driven Brands **
+### What Does The Future Hold For Any Technology Driven Brands 
 
 Technology marketing has become a big business today. Companies like Scottsdale have started pitching big clients and potentially creative ones to be precise to help them understand the relevance of technology in their day to day business model.  
