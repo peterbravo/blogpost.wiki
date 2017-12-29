@@ -18,7 +18,7 @@ A lounge that offers the best nightlife experience along with yummy and healthy 
 
 The menu comprises of a variety of delicious dishes and the starters are particularly very delicious and finger-licking good. The best part about this restaurant is that all the dishes that are served here are healthy and tasty. You can try their Hakka Noodles, Chilly Paneer and Dry Manchurian. They also offer a wide range of salad options on the menu for the diet-conscious. 
 
-_**Address: Dubliner Lounge & Fine Dining, No 1/83, 2 & 3 Floors, Club Road, Punjabi Bagh Extension, New Delhi, Delhi 110026, India. **_
+_**Address: Dubliner Lounge & Fine Dining, No 1/83, 2 & 3 Floors, Club Road, Punjabi Bagh Extension, New Delhi, Delhi 110026, India.**_
 
 ### C G’s Lounge and Bar 
 
