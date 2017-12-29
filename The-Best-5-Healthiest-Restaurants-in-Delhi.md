@@ -36,6 +36,6 @@ _**Address: The Salt Cafe Kitchen & Bar, 19 & 20, 2nd Floor, Local Shopping Comp
 
 If you are hungry and want to enjoy a plate full of healthy food, then you must visit Connexions in Gurgaon. This restaurant is so beautiful that you will fall in love with this place right when you set your foot here. All the meals that are prepared here are cooked in olive oil and have high nutrition. They offer a huge variety of salads and smoothies that are going to refresh you to the core. 
 
-_**Address: 7/85, Sharda Puri, Ramesh Nagar, New Delhi, Delhi 110015. **_
+_**Address: 7/85, Sharda Puri, Ramesh Nagar, New Delhi, Delhi 110015.**_
 
 So, go ahead and try eating at these healthy food joints. 
