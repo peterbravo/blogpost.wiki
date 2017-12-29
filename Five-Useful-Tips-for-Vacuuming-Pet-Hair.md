@@ -1,5 +1,7 @@
 If you are a proud pet owner,you might know that however much you love your pet, when it comes to cleaning that pet hair you definitely detest doing it. It is one of the biggest and deadliest night mares of a pet owner to keep the home clean of pet hair. Pets, especially cats and dogs, are excellent companions but their hair winds up virtually everywhere. Pet hair and dander are really dangerous if someone in the house is allergic to these.
+
 ![](http://www.sdzhongliangaosen.com/wp-content/uploads/2017/12/Five-Useful-Tips-for-Vacuuming-Pet-Hair.jpg)
+
 The best bet to get rid of it is to vacuum your surroundings. Here are few useful tips that will assist you in making this annoying job a little easier.
 
 ## Use Vacuum cleaner in Alternate Directions
