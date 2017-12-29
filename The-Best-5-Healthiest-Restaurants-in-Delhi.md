@@ -30,7 +30,7 @@ _**Address: CG'S Lounge, A4, Najafgarh Road, Block A, Vishal Enclave, Rajouri Ga
 
 Salt Café is located in Preet Vihar and is very popular for the different types of salads that it serves. These salads have a very high health quotient and most of its preparations are cooked using minimal oil and healthier alternatives to the regular ingredients. It also offers a facility of live screening of sports and is also kid friendly. It serves alcoholic beverages and also has a private space for dining for those who want to enjoy some privacy. 
 
-_**Address: The Salt Cafe Kitchen & Bar, 19 & 20, 2nd Floor, Local Shopping Complex, Block A, Preet Vihar, Delhi, 110092, India. **_
+_**Address: The Salt Cafe Kitchen & Bar, 19 & 20, 2nd Floor, Local Shopping Complex, Block A, Preet Vihar, Delhi, 110092, India.**_
 
 ### Connexions 
 
