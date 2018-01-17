@@ -114,5 +114,7 @@ However, one thing to keep in mind is despite the positive reviews, the company 
 
 **References:**
 [CuraDebt Debt Relief on Facebook](http://www.facebook.com/curadebt)
+
 [CuraDebt on Consumer Affairs](http://www.consumeraffairs.com/finance/curadebt.html)
+
 [CuraDebt Reviews more info](http://www.curadebt.com/curadebt-com-curadebt-reviews-fees-complaints)
