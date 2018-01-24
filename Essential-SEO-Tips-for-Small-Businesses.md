@@ -10,7 +10,7 @@ Here are some of the most essential methods that will get you started towards th
 Of course,  no plan is achievable if you are unable to figure out what you wanted to achieve in the first place. With that said, it is highly crucial that you sit down with your marketing team and visualize the successes you want to make year in a few months’ time. Once you have your goals set, it will be easier for you to come across the right strategies to apply.
 
 ## Build your team
-SEO is a pretty complex and technical area, so you have to look for the right people with the right skills to handle your online efforts. From an effective content writer to a [reputable SEO consultant], your team should compose all the necessary skills that will help you get noticed by your online audience. 
+SEO is a pretty complex and technical area, so you have to look for the right people with the right skills to handle your online efforts. From an effective content writer to a [reputable SEO consultant](https://youcanbefound.com/about-us/), your team should compose all the necessary skills that will help you get noticed by your online audience. 
 
 ## Mind your keywords
 When it comes down to getting noticed by search engines, the content you need to publish on your site or blog should include the most-sought after keywords. Well, at least this WAS the trend before. Things have changed, and SEO has shifted its focus from keywords to quality content. Still, the use of keywords remains to be an important part of content creation. It’s only a matter of knowing which keywords to use. This nothing a little research by an SEO specialist can’t do.
