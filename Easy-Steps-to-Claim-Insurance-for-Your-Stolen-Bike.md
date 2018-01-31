@@ -1,6 +1,8 @@
 Since having an insurance for every two wheeler plying on Indian roads has been made mandatory by the Indian Motor Vehicles Act, 1988, in majority of the instances people end up buying one out of compulsion. Selecting the right type of insurance keeping in mind all the needs that arise in case of any unfortunate event or loss or damage to the two-wheeler can save you from additional monetary loss against few extra bucks paid towards the premium of the insurance. 
 At any given day, the chance of your two-wheeler getting stolen is far more than that of a car. According to a survey, a thief needs 3 hours window to dispose a stolen two-wheeler. Owing to the ease with which two wheelers can be hidden or dismantled, thieves are getting more efficient in doing the crime in least number of hours possible. 
+
 ![](http://www.sdzhongliangaosen.com/wp-content/uploads/2018/01/image001.jpg)
+
 From a report published by the TOI on November, 2015, in the year 2014, in Delhi 22,223 vehicles got stolen which included 6,019 cars. Only 2,322 were recovered at the end of the year.Thus having the right kind of policy for your two wheeler can not only cover any losses incurred during an accident or losses to the third party, but also provides you a platform for making a claim on your stolen vehicle. 
 
 A comprehensive insurance cover is best suited for instances where your two wheeler is stolen and not recovered. A [third party two wheeler insurance policy](https://www.coverfox.com/two-wheeler-insurance/) will not cover any damage or loss to your own vehicle.
